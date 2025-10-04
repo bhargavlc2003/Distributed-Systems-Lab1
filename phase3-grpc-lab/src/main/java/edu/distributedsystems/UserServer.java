@@ -40,7 +40,7 @@ public class UserServer {
     }
 
     public static void main(String[] args) throws IOException, InterruptedException {
-        int port = 8080;
+        int port = 8081;
         UserServer s = new UserServer();
         s.start(port);
         s.blockUntilShutdown();
