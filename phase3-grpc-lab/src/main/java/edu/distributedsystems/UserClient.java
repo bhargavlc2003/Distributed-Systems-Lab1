@@ -12,7 +12,7 @@ public class UserClient {
 
     public static void main(String[] args) throws InterruptedException {
 
-        String target = "localhost:8080";
+        String target = "localhost:8081";
 
         ManagedChannel channel = ManagedChannelBuilder.forTarget(target)
 
