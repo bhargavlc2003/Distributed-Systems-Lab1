@@ -21,6 +21,6 @@ WORKDIR /app
 # Copy built JAR
 COPY --from=build /app/target/grpc-lab-1.0-SNAPSHOT.jar ./grpc-lab.jar
 
-EXPOSE 8080
+EXPOSE 8081
 
 ENTRYPOINT ["java","-jar","grpc-lab.jar"]
